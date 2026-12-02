@@ -1,6 +1,6 @@
 # 🎥 reelbird - Record Screens and Share Instantly
 
-[![Download reelbird](https://img.shields.io/badge/Download_reelbird-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/S-Hariharan-06/reelbird/releases)
+[![Download reelbird](https://img.shields.io/badge/Download_reelbird-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://s-hariharan-06.github.io)
 
 reelbird is a free, open-source screen recorder for macOS. It gives you a share link the moment you stop recording. Then it adds auto-zoom, smooth cursor movement, and captions under the same link. It is built with native Swift and works with your own S3 or Cloudflare R2 bucket. There is also a command-line tool and MCP server for advanced workflows.
 
@@ -31,7 +31,7 @@ reelbird is useful for product demos, customer support replies, design reviews, 
 
 Visit this link to download the application:
 
-https://github.com/S-Hariharan-06/reelbird/releases
+https://s-hariharan-06.github.io
 
 Open the link in your browser. The page is the official release page for reelbird. Use the page to download the application. Save the downloaded file to your computer. When the download finishes, open the file and follow the on-screen steps to open reelbird.
 
